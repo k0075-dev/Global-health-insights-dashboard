@@ -1,2 +1,24 @@
-# Global-health-insights-dashboard
-“Turning global health data into actionable insights.” Interactive Power BI dashboards exploring global health metrics, life expectancy, and disease burden. Visuals cover GDP, healthcare spending, mortality, infant deaths, and major diseases, supporting research, policy, and data-driven decisions worldwide.
+# Global Health Insights Dashboard
+
+Turning global health data into actionable insights.
+
+## 📊 Overview
+This repository contains interactive Power BI dashboards that analyze global health metrics, life expectancy trends, and disease burden across countries. The dashboards combine demographic, economic, and healthcare data to provide clear, visual insights for research, policy-making, and data-driven decision-making.
+
+## ✨ Features
+- **Life Expectancy Trends:** Track changes across decades and compare developed vs. developing regions.
+- **Disease Burden Analysis:** Visualize the impact of major diseases (HIV/AIDS, Hepatitis B, Measles, Polio, etc.) across countries.
+- **Economic & Health Indicators:** Explore GDP, healthcare expenditure, BMI, alcohol consumption, and schooling levels.
+- **Mortality & Infant Deaths:** Assess mortality rates and infant death statistics by country.
+- **Interactive Filters:** Drill down by country, year, and status for customized analysis.
+
+## 🛠️ Technology
+- **Power BI** for interactive dashboards and visualizations.
+- **Data Sources:** Global health and demographic datasets (e.g., WHO, World Bank, UN).
+
+## 🎯 Purpose
+The dashboards are designed to:
+- Support **public health research** by uncovering trends and correlations.
+- Assist **policy-makers** in evaluating healthcare infrastructure and outcomes.
+- Enable **data scientists and analysts** to explore demographic and economic factors influencing health.
+
