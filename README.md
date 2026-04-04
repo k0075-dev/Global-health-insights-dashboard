@@ -22,3 +22,4 @@ The dashboards are designed to:
 - Assist **policy-makers** in evaluating healthcare infrastructure and outcomes.
 - Enable **data scientists and analysts** to explore demographic and economic factors influencing health.
 
+<img width="1207" height="675" alt="image" src="https://github.com/user-attachments/assets/470e3def-809b-46eb-952c-5eb861c2871d" />
