@@ -23,3 +23,4 @@ The dashboards are designed to:
 - Enable **data scientists and analysts** to explore demographic and economic factors influencing health.
 
 <img width="1207" height="675" alt="image" src="https://github.com/user-attachments/assets/470e3def-809b-46eb-952c-5eb861c2871d" />
+<img width="1279" height="716" alt="image" src="https://github.com/user-attachments/assets/2b29b939-efc5-4647-b47a-efefbdb4d31d" />
